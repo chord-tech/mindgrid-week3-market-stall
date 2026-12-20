@@ -1,0 +1,129 @@
+
+/* STYLE GUIDE
+   Colours: Navy and Orange
+   Font: Arial
+   Spacing: 8px scale
+*/
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 24px;
+    font-family: Arial, sans-serif;
+    font-size: 1rem;
+    background: #f4f5f7;
+    color: #172b35;
+}
+
+header {
+    text-align: center;
+    background: #172b35;
+    color: white;
+    padding: 32px 16px;
+    border-radius: 12px;
+}
+
+main {
+    max-width: 1000px;
+    margin: 32px auto;
+}
+
+section {
+    margin-bottom: 32px;
+}
+
+.inventory-summary {
+    background: white;
+    padding: 24px;
+    border-radius: 12px;
+}
+
+#total-value {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #f97316;
+}
+
+.product-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.product-card {
+    background: white;
+    padding: 16px;
+    border-radius: 10px;
+    flex: 1 1 220px;
+    min-width: 0;
+}
+
+.product-card h3 {
+    overflow-wrap: anywhere;
+}
+
+.low-stock {
+    color: #d9480f;
+    font-weight: bold;
+}
+
+.add-product-section {
+    background: white;
+    padding: 24px;
+    border-radius: 12px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+input,
+button {
+    width: 100%;
+    min-height: 48px;
+    padding: 12px;
+    font: inherit;
+    border-radius: 8px;
+}
+
+input {
+    border: 1px solid #ccc;
+}
+
+button {
+    background: #f97316;
+    color: white;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    padding: 24px;
+}
+
+/* Wider screens */
+@media (min-width: 768px) {
+    body {
+        padding: 40px;
+    }
+
+    .product-card {
+        flex: 1 1 220px;
+    }
+}
+.success {
+    color: green;
+    font-weight: bold;
+}
+
+.error {
+    color: #d9480f;
+    font-weight: bold;
+}
