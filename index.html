@@ -1,0 +1,102 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Thread & Style Boutique</title>
+
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Link JavaScript -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Thread & Style Boutique</h1>
+        <p>Manage your fabric and clothing inventory.</p>
+    </header>
+
+    <main>
+
+        <!-- Inventory Summary -->
+        <section class="inventory-summary">
+            <h2>Total Stock Value</h2>
+            <p id="total-value">₦0</p>
+        </section>
+
+        <!-- Product Display -->
+        <section class="products-section">
+            <h2>Available Products</h2>
+
+            <div
+                id="product-list"
+                class="product-list"
+                aria-live="polite">
+            </div>
+        </section>
+
+        <!-- Add Product Form -->
+        <section class="add-product-section">
+            <h2>Add New Product</h2>
+
+            <form id="product-form" novalidate>
+
+                <label for="product-name">Product Name</label>
+                <input
+                    type="text"
+                    id="product-name"
+                    name="product-name"
+                    placeholder="e.g. Ankara Fabric"
+                    required
+                >
+
+                <label for="product-price">Price (₦)</label>
+                <input
+                    type="number"
+                    id="product-price"
+                    name="product-price"
+                    placeholder="e.g. 8500"
+                    min="0"
+                    step="any"
+                    required
+                >
+
+                <label for="product-quantity">Quantity</label>
+                <input
+                    type="number"
+                    id="product-quantity"
+                    name="product-quantity"
+                    placeholder="e.g. 10"
+                    min="0"
+                    step="1"
+                    required
+                >
+
+                <button type="submit">Add Product</button>
+
+                <p
+                    id="message"
+                    role="status"
+                    aria-live="polite">
+                </p>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Thread & Style Boutique &copy; 2026</p>
+    </footer>
+
+</body>
+</html>
+
+
