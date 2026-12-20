@@ -29,7 +29,7 @@ You can run the application locally without installing any additional software.
 
 **Note:** Products added through the form are stored in the JavaScript inventory array while the page is running. They are not permanently saved, so refreshing the page restores the original inventory.
 
-The GitHub Pages link will be added here after deployment.
+https://chord-tech.github.io/mindgrid-week3-market-stall/
 
 ## What I learned
 
@@ -50,6 +50,6 @@ Some of the concepts I practised include:
 
 ## Screenshot
 
-A screenshot of the application will be added here after deployment.
+![Phone view at 375px after adding a product](screenshots/phone-after-add.png)
 
-*Coming soon.*
+![Laptop view after adding a product](screenshots/laptop-after-add.png)
